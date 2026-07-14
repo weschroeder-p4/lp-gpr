@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1E3A8A">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%25" stop-color="%232563EB"/><stop offset="100%25" stop-color="%2310B981"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="url(%23g)"/><path d="M8 22 L13 15 L18 19 L24 10" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'>
+<title>GPR Financeiro — Organize as finanças do seu negócio</title>
+<meta name="description" content="O GPR transforma seus lançamentos em decisões estratégicas. DRE, DFC, fluxo de caixa, metas e orçamento em tempo real. Sem planilha, sem retrabalho.">
+<link rel="canonical" href="https://p4gestao.com.br/">
+
+<!-- Open Graph / Social -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="GPR Financeiro — Organize as finanças do seu negócio">
+<meta property="og:description" content="DRE, DFC, fluxo de caixa, metas e orçamento em tempo real. Feito pra quem cansou de operar no escuro.">
+<meta property="og:url" content="https://p4gestao.com.br/">
+<meta property="og:image" content="https://p4gestao.com.br/images/hero-mockup.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Performance: preconnect + preload -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" as="image" href="images/hero-mockup.webp" type="image/webp" fetchpriority="high">
+
+<!-- Fontes e ícones -->
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.29.0/dist/tabler-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #0F172A; line-height: 1.5; background: #fff; -webkit-font-smoothing: antialiased; }
+button { font-family: inherit; cursor: pointer; border: none; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+
+:root {
+  --b1: #1E3A8A;
+  --b2: #2563EB;
+  --g1: #10B981;
+  --g2: #059669;
+  --t1: #0F172A;
+  --t2: #475569;
+  --t3: #94A3B8;
+  --bg: #FFFFFF;
+  --bg2: #F8FAFC;
+  --bd: #E5E7EB;
+  --amber: #FBBF24;
+  --amber-h: #F59E0B;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+
+/* NAV */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 0.5px solid var(--bd);
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-icon {
+  width: 36px; height: 36px;
+  background: linear-gradient(135deg, #2563EB 0%, #10B981 100%);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff;
+}
+.brand-icon i { font-size: 20px; }
+.brand-text { font-size: 17px; font-weight: 600; line-height: 1; }
+.brand-sub { font-size: 10px; color: var(--t3); text-transform: uppercase; letter-spacing: 0.6px; margin-top: 3px; font-weight: 500; }
+.nav-links { display: flex; gap: 28px; font-size: 14px; color: var(--t2); font-weight: 500; }
+.nav-links a { transition: color 0.15s; }
+.nav-links a:hover { color: var(--t1); }
+.nav-actions { display: flex; gap: 10px; align-items: center; }
+.btn-ghost { background: transparent; color: var(--t1); padding: 8px 14px; font-size: 14px; font-weight: 500; }
+.btn-cta-nav {
+  background: var(--amber); color: var(--t1);
+  padding: 10px 18px; border-radius: 8px;
+  font-size: 14px; font-weight: 600;
+  transition: background 0.15s;
+}
+.btn-cta-nav:hover { background: var(--amber-h); }
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 40%, #10B981 100%);
+  padding: 88px 0 96px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute; top: -180px; right: -140px;
+  width: 500px; height: 500px; border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+}
+.hero::after {
+  content: "";
+  position: absolute; bottom: -200px; left: -100px;
+  width: 420px; height: 420px; border-radius: 50%;
+  background: rgba(255,255,255,0.04);
+}
+.hero-inner { position: relative; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
+.hero-copy { max-width: 640px; }
+.h-badge {
+  display: inline-flex; align-items: center; gap: 14px;
+  padding: 0 0 0 16px;
+  border-left: 3px solid var(--amber);
+  font-size: 11px; margin-bottom: 32px;
+  text-transform: uppercase; letter-spacing: 2.4px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.4;
+}
+.h-badge::after {
+  content: ""; width: 32px; height: 1px;
+  background: rgba(255,255,255,0.4);
+}
+
+/* HERO MOCKUP */
+.hero-mockup {
+  position: relative;
+  display: flex; align-items: center; justify-content: center;
+  margin-top: 40px;
+  margin-right: -60px;
+  transform: scale(1.0);
+  transform-origin: right center;
+}
+/* Glow radial atrás do mockup */
+.hero-mockup::before {
+  content: "";
+  position: absolute;
+  top: 10%; left: 10%; right: 10%; bottom: 20%;
+  background: radial-gradient(ellipse at center, rgba(255,255,255,0.22) 0%, rgba(134,239,172,0.15) 40%, transparent 70%);
+  filter: blur(30px);
+  pointer-events: none;
+  z-index: 0;
+}
+/* Sombra "piso" abaixo do mockup */
+.hero-mockup::after {
+  content: "";
+  position: absolute;
+  bottom: -6%;
+  left: 10%; right: 10%;
+  height: 40px;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 40%, transparent 75%);
+  filter: blur(18px);
+  z-index: 0;
+}
+.hero-mockup img {
+  width: 100%; height: auto; display: block;
+  position: relative; z-index: 1;
+  filter: drop-shadow(0 40px 60px rgba(0,0,0,0.4)) drop-shadow(0 15px 25px rgba(0,0,0,0.25));
+}
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero-mockup { max-width: 520px; margin: 0 auto; transform: none; }
+}
+.hero h1 {
+  font-size: 56px; font-weight: 700;
+  line-height: 1.08; margin-bottom: 20px;
+  letter-spacing: -1.2px;
+}
+.h-sub { font-size: 17px; color: rgba(255,255,255,0.9); line-height: 1.6; margin-bottom: 36px; max-width: 640px; }
+.bullets {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 12px 32px; margin-bottom: 40px;
+  max-width: 640px;
+}
+.bullet { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.bullet i { color: #86EFAC; font-size: 18px; flex-shrink: 0; }
+.ctas { display: flex; gap: 14px; margin-bottom: 20px; flex-wrap: wrap; }
+.cta-p {
+  background: var(--amber); color: var(--t1);
+  padding: 15px 30px; border-radius: 10px;
+  font-size: 15px; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 10px;
+  transition: background 0.15s, transform 0.1s;
+}
+.cta-p:hover { background: var(--amber-h); }
+.cta-p:active { transform: scale(0.98); }
+.cta-p i { font-size: 18px; }
+.cta-s {
+  background: rgba(255,255,255,0.1); color: #fff;
+  padding: 15px 26px; border-radius: 10px;
+  font-size: 15px; font-weight: 600;
+  border: 0.5px solid rgba(255,255,255,0.5);
+  display: inline-flex; align-items: center; gap: 10px;
+  transition: background 0.15s;
+}
+.cta-s:hover { background: rgba(255,255,255,0.18); }
+.cta-s i { font-size: 18px; }
+.reinf {
+  font-size: 13px; color: rgba(255,255,255,0.75);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+.dot { width: 4px; height: 4px; border-radius: 50%; background: rgba(255,255,255,0.5); }
+
+@media (max-width: 768px) {
+  .hero { padding: 60px 0 64px; }
+  .hero h1 { font-size: 36px; }
+  .h-sub { font-size: 15px; }
+  .bullets { grid-template-columns: 1fr; }
+}
+
+/* TRUST */
+.trust { background: var(--bg2); padding: 32px 0; border-bottom: 0.5px solid var(--bd); }
+.trust-inner { text-align: center; }
+.trust-l { font-size: 11px; color: var(--t2); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 18px; font-weight: 500; }
+.trust-lg { display: flex; align-items: center; justify-content: center; gap: 44px; flex-wrap: wrap; }
+.lg-ph { width: 100px; height: 30px; background: #CBD5E1; border-radius: 4px; opacity: 0.5; }
+
+/* SECTIONS */
+.sect { padding: 96px 0; }
+.sect-alt { background: var(--bg2); }
+.sect-t {
+  font-size: 40px; font-weight: 700;
+  text-align: center; margin-bottom: 16px;
+  letter-spacing: -0.8px;
+  max-width: 800px; margin-left: auto; margin-right: auto;
+}
+.sect-s {
+  font-size: 17px; color: var(--t2);
+  text-align: center; max-width: 640px;
+  margin: 0 auto 56px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .sect { padding: 64px 0; }
+  .sect-t { font-size: 30px; }
+  .sect-s { font-size: 15px; margin-bottom: 40px; }
+}
+
+/* PROBLEMA */
+.p-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.p-card { background: #fff; border: 0.5px solid var(--bd); border-radius: 14px; padding: 28px 24px; page-break-inside: avoid; }
+.p-ico { width: 48px; height: 48px; background: #FEF2F2; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #DC2626; margin-bottom: 18px; }
+.p-ico i { font-size: 24px; }
+.p-t { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
+.p-d { font-size: 14px; color: var(--t2); line-height: 1.6; }
+
+/* SOLUÇÃO — SEÇÃO SHOWCASE */
+.showcase {
+  position: relative;
+  padding: 96px 0 80px;
+  background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+  overflow: hidden;
+}
+.showcase-inner { position: relative; z-index: 2; }
+
+/* Círculo com bar chart (esquerda) */
+.sc-deco-1 {
+  position: absolute; pointer-events: none; z-index: 2;
+  top: 300px; left: 8%;
+  width: 130px; height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.95) 0%, rgba(219,234,254,0.35) 100%);
+  border: 1.5px solid rgba(16,185,129,0.28);
+  box-shadow: 0 20px 40px -15px rgba(16,185,129,0.18), inset 0 0 20px rgba(255,255,255,0.5);
+  display: flex; align-items: flex-end; justify-content: center;
+  padding: 32px 26px;
+  gap: 6px;
+}
+.sc-deco-1 .sc-bar {
+  flex: 1; background: linear-gradient(180deg, #6EE7B7 0%, #10B981 100%);
+  border-radius: 4px 4px 2px 2px;
+}
+.sc-deco-1 .sc-bar:nth-child(1) { height: 45%; }
+.sc-deco-1 .sc-bar:nth-child(2) { height: 70%; }
+.sc-deco-1 .sc-bar:nth-child(3) { height: 90%; }
+
+/* Card widget (direita) — pie chart + linhas */
+.sc-deco-2 {
+  position: absolute; pointer-events: none; z-index: 2;
+  top: 300px; right: 7%;
+  width: 170px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px 18px;
+  border: 1px solid rgba(226,232,240,0.9);
+  box-shadow: 0 20px 40px -15px rgba(16,185,129,0.25);
+  display: flex; align-items: center; gap: 14px;
+}
+.sc-deco-2 .sc-pie {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: conic-gradient(#10B981 0deg 220deg, #DBEAFE 220deg 360deg);
+  flex-shrink: 0;
+}
+.sc-deco-2 .sc-lines { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.sc-deco-2 .sc-lines span {
+  height: 6px; background: linear-gradient(90deg, #E2E8F0 0%, #F1F5F9 100%);
+  border-radius: 3px; display: block;
+}
+.sc-deco-2 .sc-lines span:first-child { width: 100%; background: linear-gradient(90deg, #10B981 0%, #6EE7B7 100%); }
+.sc-deco-2 .sc-lines span:nth-child(2) { width: 75%; }
+.sc-deco-2 .sc-lines span:nth-child(3) { width: 55%; }
+
+/* Padrão de pontos */
+.sc-dots {
+  position: absolute; z-index: 1;
+  background-image: radial-gradient(circle, #94A3B8 1.2px, transparent 1.2px);
+  background-size: 12px 12px;
+  opacity: 0.35;
+  pointer-events: none;
+}
+.sc-dots-1 { top: 440px; left: 10%; width: 100px; height: 80px; }
+.sc-dots-2 { top: 440px; right: 10%; width: 100px; height: 80px; }
+
+/* Linhas de crescimento — começam atrás do mockup */
+.sc-wave {
+  position: absolute; pointer-events: none; z-index: 1;
+}
+.sc-wave-1 { top: 470px; left: 14%; width: 280px; opacity: 0.75; }
+.sc-wave-2 { top: 400px; right: 3%; width: 340px; opacity: 0.9; }
+
+/* Blush — camadas suaves de cor atrás do mockup */
+.sc-blush {
+  position: absolute; pointer-events: none;
+  border-radius: 50%;
+  filter: blur(70px);
+  z-index: 0;
+}
+.sc-blush-blue-1 {
+  top: 240px; left: -80px;
+  width: 520px; height: 480px;
+  background: radial-gradient(circle at center, rgba(59,130,246,0.28) 0%, rgba(59,130,246,0.14) 45%, transparent 75%);
+}
+.sc-blush-green-1 {
+  top: 220px; right: -100px;
+  width: 540px; height: 500px;
+  background: radial-gradient(circle at center, rgba(16,185,129,0.28) 0%, rgba(52,211,153,0.14) 45%, transparent 75%);
+}
+.sc-blush-blue-2 {
+  top: 380px; left: 18%;
+  width: 340px; height: 340px;
+  background: radial-gradient(circle at center, rgba(96,165,250,0.22) 0%, transparent 70%);
+}
+.sc-blush-green-2 {
+  top: 380px; right: 18%;
+  width: 360px; height: 360px;
+  background: radial-gradient(circle at center, rgba(52,211,153,0.22) 0%, transparent 70%);
+}
+.sc-blush-center {
+  top: 460px; left: 50%;
+  transform: translateX(-50%);
+  width: 720px; height: 260px;
+  background: radial-gradient(ellipse at center, rgba(191,219,254,0.5) 0%, rgba(167,243,208,0.35) 50%, transparent 80%);
+  filter: blur(50px);
+}
+
+/* Headline — colada no mockup */
+.sc-head { text-align: center; max-width: 900px; margin: 0 auto 0; position: relative; z-index: 3; }
+.sc-head h2 {
+  font-size: 52px; font-weight: 700;
+  line-height: 1.08; letter-spacing: -1.5px;
+  color: var(--t1); margin-bottom: 2px;
+}
+.sc-head p {
+  font-size: 18px; color: var(--t2);
+  line-height: 1.5; max-width: 620px; margin: 0 auto;
+}
+
+/* Mockup wrap */
+.mockup-wrap { display: flex; justify-content: center; margin-bottom: 72px; position: relative; z-index: 3; margin-top: -8px; padding-bottom: 0; }
+.mockup-wrap img { width: 100%; max-width: 1100px; height: auto; display: block; position: relative; z-index: 3; }
+/* Sombra elíptica sob os pés do mockup — sobreposta na base */
+.mockup-wrap::after {
+  content: "";
+  position: absolute;
+  bottom: 2%;
+  left: 20%; right: 20%;
+  height: 34px;
+  background: radial-gradient(ellipse at center, rgba(15,23,42,0.42) 0%, rgba(15,23,42,0.2) 40%, transparent 78%);
+  filter: blur(14px);
+  z-index: 4;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .sc-head h2 { font-size: 32px; }
+  .sc-deco-1 { width: 68px; height: 68px; top: 250px; padding: 10px 8px; }
+  .sc-deco-2 { width: 120px; padding: 10px 12px; top: 240px; }
+  .sc-deco-2 .sc-pie { width: 28px; height: 28px; }
+  .sc-dots-1, .sc-dots-2 { display: none; }
+  .sc-wave-1, .sc-wave-2 { display: none; }
+  .sc-blush-blue-2, .sc-blush-green-2 { display: none; }
+}
+
+.sol-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.sol-card { background: #fff; border: 0.5px solid var(--bd); border-radius: 14px; padding: 24px 20px; page-break-inside: avoid; }
+.sol-ico { width: 42px; height: 42px; background: linear-gradient(135deg, #DBEAFE 0%, #D1FAE5 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #059669; margin-bottom: 16px; }
+.sol-ico i { font-size: 22px; }
+.sol-t { font-size: 15px; font-weight: 600; margin-bottom: 8px; line-height: 1.3; }
+.sol-d { font-size: 13px; color: var(--t2); line-height: 1.55; }
+@media (max-width: 1100px) { .sol-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 720px) { .sol-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .sol-grid { grid-template-columns: 1fr; } }
+
+/* RECURSOS */
+.f-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.f-card { background: #fff; border: 0.5px solid var(--bd); border-radius: 14px; padding: 26px 22px; page-break-inside: avoid; transition: transform 0.15s, box-shadow 0.15s; }
+.f-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px -8px rgba(30,58,138,0.1); }
+.f-ico { width: 42px; height: 42px; background: #EFF6FF; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #2563EB; margin-bottom: 16px; }
+.f-ico i { font-size: 22px; }
+.f-t { font-size: 16px; font-weight: 600; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.f-d { font-size: 13.5px; color: var(--t2); line-height: 1.6; }
+.f-badge {
+  font-size: 10px; background: linear-gradient(135deg, #2563EB, #10B981);
+  color: #fff; padding: 2px 7px; border-radius: 5px;
+  font-weight: 600; letter-spacing: 0.4px;
+}
+
+/* DIFERENCIAIS */
+.d-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.d-card { padding: 26px 22px; border-radius: 14px; page-break-inside: avoid; }
+.d-1 { background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%); }
+.d-2 { background: linear-gradient(135deg, #F0FDF4 0%, #D1FAE5 100%); }
+.d-3 { background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%); }
+.d-4 { background: linear-gradient(135deg, #FCE7F3 0%, #FBCFE8 100%); }
+.d-5 { background: linear-gradient(135deg, #EDE9FE 0%, #DDD6FE 100%); }
+.d-t { font-size: 17px; font-weight: 600; margin-bottom: 10px; color: var(--t1); line-height: 1.25; }
+.d-d { font-size: 13.5px; color: #334155; line-height: 1.6; }
+@media (max-width: 1100px) { .d-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 720px) { .d-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .d-grid { grid-template-columns: 1fr; } }
+
+/* PÚBLICO */
+.a-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.a-card { background: #fff; border: 0.5px solid var(--bd); border-radius: 12px; padding: 26px 18px; text-align: center; transition: transform 0.15s, border-color 0.15s; display: flex; align-items: center; justify-content: center; min-height: 84px; }
+.a-card:hover { transform: translateY(-2px); border-color: #10B981; }
+.a-l { font-size: 14.5px; font-weight: 600; color: var(--t1); line-height: 1.35; }
+@media (max-width: 900px) { .a-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .a-grid { grid-template-columns: 1fr; } }
+
+/* SEGURANÇA */
+.s-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.s-card { background: #fff; border: 0.5px solid var(--bd); border-radius: 14px; padding: 28px 22px; text-align: center; page-break-inside: avoid; }
+.s-ico { width: 56px; height: 56px; background: #F0FDF4; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; color: #059669; margin-bottom: 16px; }
+.s-ico i { font-size: 28px; }
+.s-t { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+.s-d { font-size: 13.5px; color: var(--t2); line-height: 1.6; }
+
+/* PLANOS */
+.plans { display: flex; justify-content: center; margin-top: 8px; }
+.plans .plan { max-width: 420px; width: 100%; }
+.plan { background: #fff; border: 0.5px solid var(--bd); border-radius: 16px; padding: 32px 26px; display: flex; flex-direction: column; position: relative; page-break-inside: avoid; }
+.plan.rec { border: 2px solid #10B981; box-shadow: 0 10px 40px -12px rgba(16,185,129,0.25); }
+.pl-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #2563EB, #10B981); color: #fff; font-size: 11px; font-weight: 600; padding: 5px 14px; border-radius: 999px; letter-spacing: 0.3px; }
+.pl-name { font-size: 12px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--t2); margin-bottom: 10px; font-weight: 600; }
+.pl-tag { font-size: 13.5px; color: var(--t2); margin-bottom: 22px; min-height: 40px; line-height: 1.5; }
+.pl-price { display: flex; align-items: baseline; gap: 6px; margin-bottom: 6px; }
+.pl-cur { font-size: 15px; color: var(--t2); }
+.pl-val { font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: -1px; }
+.pl-per { font-size: 13px; color: var(--t2); }
+.pl-sub { font-size: 12px; color: var(--t2); margin-bottom: 20px; min-height: 16px; }
+.pl-cta { display: block; width: 100%; padding: 13px; border-radius: 10px; border: 0.5px solid var(--bd); background: #fff; font-size: 14px; font-weight: 600; margin-bottom: 20px; transition: all 0.15s; color: var(--t1); }
+.pl-cta:hover { background: var(--bg2); }
+.plan.rec .pl-cta { background: var(--amber); border-color: transparent; }
+.plan.rec .pl-cta:hover { background: var(--amber-h); }
+.pl-div { border: 0; border-top: 0.5px solid var(--bd); margin: 6px 0 16px; }
+.pl-ft { font-size: 11px; color: var(--t2); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 12px; font-weight: 600; }
+.pl-list { padding: 0; margin: 0 0 16px; font-size: 13.5px; line-height: 1.6; }
+.pl-list li { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+.pl-list li i { color: #10B981; font-size: 16px; margin-top: 2px; flex-shrink: 0; }
+.pl-bonus { background: #FEF3C7; border-radius: 10px; padding: 14px 16px; margin-top: auto; font-size: 12.5px; color: #92400E; display: flex; gap: 10px; }
+.pl-bonus i { color: #D97706; font-size: 18px; flex-shrink: 0; }
+.pl-bonus strong { display: block; font-weight: 600; margin-bottom: 3px; }
+.plans-foot { font-size: 13px; color: var(--t2); text-align: center; margin-top: 28px; }
+
+/* CURSO BÔNUS */
+.course {
+  background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%);
+  padding: 96px 0;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.course::before {
+  content: ""; position: absolute; top: -120px; right: -80px;
+  width: 380px; height: 380px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(251,191,36,0.15) 0%, transparent 70%);
+}
+.course::after {
+  content: ""; position: absolute; bottom: -140px; left: -100px;
+  width: 400px; height: 400px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(16,185,129,0.12) 0%, transparent 70%);
+}
+.course-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.course-tag {
+  display: inline-flex; align-items: center; gap: 14px;
+  padding: 0 0 0 16px;
+  border-left: 3px solid var(--amber);
+  font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 2.4px;
+  color: var(--amber);
+  margin-bottom: 28px;
+  line-height: 1.4;
+}
+.course-tag::after {
+  content: ""; width: 32px; height: 1px;
+  background: rgba(251,191,36,0.5);
+}
+.course-t {
+  font-size: 40px; font-weight: 700;
+  line-height: 1.1; margin-bottom: 20px; letter-spacing: -0.8px;
+}
+.course-t span { color: var(--amber); }
+.course-sub {
+  font-size: 17px; line-height: 1.65;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 32px;
+}
+.course-list { margin: 0 0 32px; padding: 0; }
+.course-list li {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 10px 0;
+  font-size: 15px;
+  color: rgba(255,255,255,0.95);
+  border-bottom: 0.5px solid rgba(255,255,255,0.08);
+}
+.course-list li:last-child { border-bottom: 0; }
+.course-list li i {
+  color: var(--amber); font-size: 20px; flex-shrink: 0; margin-top: 1px;
+}
+.course-meta {
+  display: flex; gap: 24px; margin-bottom: 32px; flex-wrap: wrap;
+}
+.course-meta-item {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: rgba(255,255,255,0.8);
+}
+.course-meta-item i { color: var(--amber); font-size: 18px; }
+.course-cta {
+  background: var(--amber); color: var(--t1);
+  padding: 15px 30px; border-radius: 10px;
+  font-size: 15px; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 10px;
+  transition: background 0.15s;
+}
+.course-cta:hover { background: var(--amber-h); }
+.course-cta i { font-size: 18px; }
+
+.course-visual {
+  aspect-ratio: 4 / 5;
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(251,191,36,0.15) 0%, rgba(16,185,129,0.12) 100%);
+  border: 1px solid rgba(255,255,255,0.15);
+  position: relative;
+  overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 30px 80px -30px rgba(0,0,0,0.5);
+  padding: 20px;
+}
+.course-visual-badge {
+  position: absolute; top: 24px; left: 24px;
+  background: var(--amber); color: var(--t1);
+  font-size: 10px; font-weight: 700;
+  padding: 6px 12px; border-radius: 999px;
+  text-transform: uppercase; letter-spacing: 1px;
+  display: flex; align-items: center; gap: 6px;
+  z-index: 2;
+}
+.course-visual img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.35));
+}
+
+@media (max-width: 900px) {
+  .course-inner { grid-template-columns: 1fr; gap: 40px; }
+  .course-t { font-size: 30px; }
+  .course-visual { max-width: 400px; margin: 0 auto; }
+}
+
+/* DEPOIMENTOS */
+.t-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.t-card { background: #fff; border: 0.5px solid var(--bd); border-radius: 14px; padding: 26px 24px; page-break-inside: avoid; }
+.t-stars { display: flex; gap: 3px; margin-bottom: 14px; color: #F59E0B; }
+.t-stars i { font-size: 16px; }
+.t-q { font-size: 14.5px; line-height: 1.65; margin-bottom: 18px; color: var(--t1); }
+.t-au { display: flex; align-items: center; gap: 12px; }
+.t-av { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #2563EB, #10B981); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 14px; }
+.t-nm { font-size: 14px; font-weight: 600; }
+.t-rl { font-size: 12px; color: var(--t2); }
+
+/* CTA FINAL */
+.cta-final {
+  background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 40%, #10B981 100%);
+  padding: 88px 0; text-align: center; color: #fff;
+  position: relative; overflow: hidden;
+}
+.cta-final::before {
+  content: ""; position: absolute; top: -100px; right: -80px;
+  width: 300px; height: 300px; border-radius: 50%;
+  background: rgba(255,255,255,0.06);
+}
+.cta-final-inner { position: relative; z-index: 1; }
+.cta-final h2 { font-size: 40px; font-weight: 700; margin-bottom: 16px; letter-spacing: -0.8px; }
+.cta-final p { font-size: 17px; color: rgba(255,255,255,0.9); margin: 0 auto 32px; max-width: 560px; line-height: 1.6; }
+.cta-fb { display: inline-flex; align-items: center; gap: 10px; background: var(--amber); color: var(--t1); padding: 17px 34px; border-radius: 10px; font-size: 16px; font-weight: 600; margin-bottom: 16px; transition: background 0.15s, transform 0.1s; }
+.cta-fb:hover { background: var(--amber-h); }
+.cta-fb:active { transform: scale(0.98); }
+.cta-fb i { font-size: 20px; }
+.cta-fs { font-size: 13px; color: rgba(255,255,255,0.75); }
+
+@media (max-width: 768px) { .cta-final h2 { font-size: 30px; } }
+
+/* FAQ */
+.faq { max-width: 780px; margin: 0 auto; }
+.faq-i { background: #fff; border: 0.5px solid var(--bd); border-radius: 12px; margin-bottom: 12px; overflow: hidden; page-break-inside: avoid; }
+.faq-i summary {
+  padding: 20px 24px; cursor: pointer; font-size: 15px; font-weight: 600;
+  list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  transition: background 0.15s;
+}
+.faq-i summary:hover { background: var(--bg2); }
+.faq-i summary::-webkit-details-marker { display: none; }
+.faq-i summary::after { content: "+"; color: var(--t2); font-size: 24px; font-weight: 400; flex-shrink: 0; line-height: 1; }
+.faq-i[open] summary::after { content: "−"; }
+.faq-a { padding: 0 24px 20px; font-size: 14px; color: var(--t2); line-height: 1.7; }
+
+/* FOOTER */
+.footer { background: #0F172A; color: rgba(255,255,255,0.7); padding: 64px 0 32px; }
+.f-grid-fp { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 40px; margin-bottom: 40px; }
+.f-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.f-brand-t { font-size: 17px; font-weight: 600; color: #fff; }
+.f-about { font-size: 13.5px; line-height: 1.7; max-width: 320px; }
+.f-col-t { font-size: 12px; font-weight: 600; color: #fff; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.6px; }
+.f-col a { display: block; color: rgba(255,255,255,0.6); font-size: 14px; padding: 6px 0; transition: color 0.15s; }
+.f-col a:hover { color: #fff; }
+.f-bot { border-top: 0.5px solid rgba(255,255,255,0.12); padding-top: 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 12.5px; }
+.f-soc { display: flex; gap: 16px; }
+.f-soc a { color: rgba(255,255,255,0.6); font-size: 18px; transition: color 0.15s; }
+.f-soc a:hover { color: #fff; }
+
+@media (max-width: 768px) {
+  .f-grid-fp { grid-template-columns: 1fr 1fr; gap: 32px; }
+}
+
+.hidden { display: none; }
+
+/* ================================
+   RESPONSIVIDADE MOBILE (< 768px)
+   ================================ */
+@media (max-width: 768px) {
+  .container { padding: 0 20px; }
+
+  /* NAV mobile */
+  .nav-inner { padding: 14px 0; }
+  .nav-links { display: none; }
+  .nav-actions .btn-ghost { display: none; }
+  .btn-cta-nav { padding: 9px 14px; font-size: 13px; }
+  .brand-icon { width: 32px; height: 32px; }
+  .brand-icon i { font-size: 18px; }
+  .brand-text { font-size: 15px; }
+  .brand-sub { font-size: 9px; }
+
+  /* HERO mobile */
+  .hero { padding: 48px 0 56px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-copy { max-width: 100%; }
+  .hero h1 { font-size: 32px; letter-spacing: -0.8px; }
+  .h-sub { font-size: 14.5px; margin-bottom: 28px; }
+  .h-badge { font-size: 10px; letter-spacing: 1.8px; margin-bottom: 22px; padding-left: 12px; }
+  .h-badge::after { display: none; }
+  .bullets { grid-template-columns: 1fr; gap: 10px 0; margin-bottom: 32px; }
+  .bullet { font-size: 13.5px; }
+  .ctas { flex-direction: column; gap: 10px; }
+  .cta-p, .cta-s { width: 100%; justify-content: center; padding: 14px 20px; font-size: 14.5px; }
+  .reinf { font-size: 12px; }
+  .hero-mockup { margin-top: 8px; margin-right: 0; transform: none; max-width: 100%; }
+
+  /* TRUST bar */
+  .trust { padding: 24px 0; }
+  .trust-lg { gap: 24px; }
+  .lg-ph { width: 70px !important; height: 22px; }
+
+  /* SECTIONS gerais */
+  .sect { padding: 56px 0; }
+  .sect-t { font-size: 26px; letter-spacing: -0.5px; }
+  .sect-s { font-size: 14.5px; margin-bottom: 32px; }
+
+  /* SHOWCASE dobra 2 mobile */
+  .showcase { padding: 56px 0 40px; }
+  .sc-head h2 { font-size: 26px; letter-spacing: -0.5px; }
+  .sc-head p { font-size: 14px; padding: 0 8px; }
+  .sc-deco-1, .sc-deco-2, .sc-dots, .sc-wave { display: none; }
+  .sc-blush-blue-1, .sc-blush-green-1 { width: 300px; height: 300px; }
+  .sc-blush-blue-2, .sc-blush-green-2, .sc-blush-center { display: none; }
+  .mockup-wrap { margin-bottom: 40px; }
+  .mockup-wrap::after { left: 12%; right: 12%; height: 20px; }
+
+  /* PROBLEMA */
+  .p-grid { gap: 14px; }
+  .p-card { padding: 22px 18px; }
+  .p-t { font-size: 16px; }
+  .p-d { font-size: 13.5px; }
+
+  /* RECURSOS */
+  .f-grid { gap: 14px; }
+  .f-card { padding: 22px 18px; }
+
+  /* CURSO bônus */
+  .course { padding: 56px 0; }
+  .course-inner { grid-template-columns: 1fr; gap: 32px; }
+  .course-t { font-size: 26px; letter-spacing: -0.5px; }
+  .course-sub { font-size: 14.5px; margin-bottom: 24px; }
+  .course-list li { font-size: 14px; padding: 8px 0; }
+  .course-meta { gap: 14px 16px; margin-bottom: 24px; }
+  .course-meta-item { font-size: 12.5px; }
+  .course-cta { width: 100%; justify-content: center; }
+  .course-visual { max-width: 340px; margin: 0 auto; }
+  .course-visual-badge { top: 16px; left: 16px; font-size: 9px; padding: 5px 10px; }
+
+  /* PLANOS */
+  .plan { padding: 28px 22px; }
+  .pl-tag { min-height: 0; font-size: 13px; margin-bottom: 18px; }
+  .pl-val { font-size: 36px; }
+  .pl-list { font-size: 13px; }
+
+  /* DEPOIMENTOS */
+  .t-grid { gap: 14px; }
+  .t-card { padding: 22px 20px; }
+  .t-q { font-size: 14px; }
+
+  /* CTA final */
+  .cta-final { padding: 56px 0; }
+  .cta-final h2 { font-size: 26px; letter-spacing: -0.5px; }
+  .cta-final p { font-size: 14.5px; margin-bottom: 24px; }
+  .cta-fb { padding: 15px 26px; font-size: 15px; }
+
+  /* FAQ */
+  .faq-i summary { padding: 16px 18px; font-size: 14px; }
+  .faq-a { padding: 0 18px 16px; font-size: 13.5px; }
+
+  /* FOOTER */
+  .footer { padding: 48px 0 24px; }
+  .f-grid-fp { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .f-about { font-size: 13px; }
+  .f-bot { flex-direction: column; align-items: flex-start; font-size: 12px; }
+}
+
+/* ================================
+   ULTRA-COMPACT (< 380px)
+   ================================ */
+@media (max-width: 380px) {
+  .hero h1 { font-size: 28px; }
+  .sect-t, .sc-head h2, .course-t, .cta-final h2 { font-size: 24px; }
+  .f-grid-fp { grid-template-columns: 1fr; }
+}
+
+/* PRINT (PDF export) */
+@media print {
+  body { font-size: 12pt; }
+  .nav { position: static; }
+  .sect { padding: 40px 0; page-break-inside: auto; }
+  .hero { padding: 60px 0; page-break-after: avoid; }
+  .cta-final { page-break-inside: avoid; }
+  .footer { page-break-inside: avoid; }
+  .plan, .f-card, .sol-card, .p-card, .t-card, .faq-i { page-break-inside: avoid; }
+  .faq-i { page-break-inside: avoid; }
+  .faq-i summary { padding: 12px 16px; }
+  .faq-i:not([open]) .faq-a { display: block; padding: 0 16px 12px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-icon"><i class="ti ti-chart-line" aria-hidden="true"></i></div>
+        <div>
+          <div class="brand-text">GPR</div>
+          <div class="brand-sub">Gestão para Resultado</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#recursos">Recursos</a>
+        <a href="#planos">Planos</a>
+        <a href="#">Blog</a>
+        <a href="#">Contato</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-ghost">Entrar</button>
+        <button class="btn-cta-nav">Agendar demonstração</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="h-badge">Gestão financeira para quem quer resultado</div>
+          <h1>Organize as finanças do seu negócio! Tudo em um só lugar.</h1>
+          <p class="h-sub">O GPR transforma seus lançamentos de vendas e despesas em decisões estratégicas. DRE, DFC, fluxo de caixa, metas e orçamento acompanhados em tempo real — sem planilha, sem retrabalho.</p>
+          <div class="bullets">
+            <div class="bullet"><i class="ti ti-check" aria-hidden="true"></i>Fluxo de caixa, DRE e DFC automáticos</div>
+            <div class="bullet"><i class="ti ti-check" aria-hidden="true"></i>Meta × Realizado e Orçado × Realizado</div>
+            <div class="bullet"><i class="ti ti-check" aria-hidden="true"></i>Dashboard visual com modo escuro</div>
+            <div class="bullet"><i class="ti ti-check" aria-hidden="true"></i>Multiempresa nativo — até 10 CNPJs</div>
+          </div>
+          <div class="ctas">
+            <button class="cta-p"><i class="ti ti-calendar-event" aria-hidden="true"></i>Agendar demonstração</button>
+            <button class="cta-s"><i class="ti ti-message-circle" aria-hidden="true"></i>Falar com especialista</button>
+          </div>
+          <div class="reinf">
+            <span>Atendimento humano</span>
+            <span class="dot"></span>
+            <span>Resposta em minutos</span>
+            <span class="dot"></span>
+            <span>Sem compromisso</span>
+          </div>
+        </div>
+        <div class="hero-mockup">
+          <picture>
+            <source srcset="images/hero-mockup.webp" type="image/webp">
+            <img src="images/hero-mockup.png" alt="Dashboard do GPR Financeiro em desktop, tablet e celular" width="1200" height="800" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="container">
+    <div class="trust-inner">
+      <div class="trust-l">Empresas que decidiram parar de gerir no escuro</div>
+      <div class="trust-lg">
+        <div class="lg-ph"></div>
+        <div class="lg-ph" style="width:80px"></div>
+        <div class="lg-ph" style="width:120px"></div>
+        <div class="lg-ph" style="width:90px"></div>
+        <div class="lg-ph" style="width:110px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect">
+  <div class="container">
+    <h2 class="sect-t">Você fatura bem. Mas sabe o quanto está sobrando?</h2>
+    <p class="sect-s">A maioria das empresas conhece o extrato bancário melhor do que o próprio lucro. Vive apagando incêndio no caixa, sem entender de onde o dinheiro sai nem pra onde deveria ir.</p>
+    <div class="p-grid">
+      <div class="p-card">
+        <div class="p-ico"><i class="ti ti-currency-dollar-off" aria-hidden="true"></i></div>
+        <h3 class="p-t">Fatura, mas não sabe o lucro real</h3>
+        <p class="p-d">O banco não te diz quanto sobrou. E o Excel também não.</p>
+      </div>
+      <div class="p-card">
+        <div class="p-ico"><i class="ti ti-alert-triangle" aria-hidden="true"></i></div>
+        <h3 class="p-t">Caixa apertado sem explicação</h3>
+        <p class="p-d">Contas chegam de surpresa, receitas atrasam e a projeção você faz na base do "acho".</p>
+      </div>
+      <div class="p-card">
+        <div class="p-ico"><i class="ti ti-file-x" aria-hidden="true"></i></div>
+        <h3 class="p-t">Planilha que ninguém atualiza</h3>
+        <p class="p-d">Tentou organizar no Google Sheets. Ficou complexo, ficou parado, ficou inútil.</p>
+      </div>
+      <div class="p-card">
+        <div class="p-ico"><i class="ti ti-target-off" aria-hidden="true"></i></div>
+        <h3 class="p-t">Metas que só vivem no PowerPoint</h3>
+        <p class="p-d">Você definiu meta pro ano. Depois disso, ninguém mais acompanhou.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase">
+  <!-- Blush — camadas de cor atrás do mockup -->
+  <div class="sc-blush sc-blush-blue-1" aria-hidden="true"></div>
+  <div class="sc-blush sc-blush-green-1" aria-hidden="true"></div>
+  <div class="sc-blush sc-blush-blue-2" aria-hidden="true"></div>
+  <div class="sc-blush sc-blush-green-2" aria-hidden="true"></div>
+  <div class="sc-blush sc-blush-center" aria-hidden="true"></div>
+
+  <!-- Círculo com bar chart (esquerda) -->
+  <div class="sc-deco-1" aria-hidden="true">
+    <div class="sc-bar"></div>
+    <div class="sc-bar"></div>
+    <div class="sc-bar"></div>
+  </div>
+
+  <!-- Card widget (direita): pie chart + linhas -->
+  <div class="sc-deco-2" aria-hidden="true">
+    <div class="sc-pie"></div>
+    <div class="sc-lines"><span></span><span></span><span></span></div>
+  </div>
+
+  <!-- Padrão de pontos -->
+  <div class="sc-dots sc-dots-1" aria-hidden="true"></div>
+  <div class="sc-dots sc-dots-2" aria-hidden="true"></div>
+
+  <!-- Curva suave (esquerda) -->
+  <svg class="sc-wave sc-wave-1" viewBox="-6 -6 292 92" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M0 65 Q80 55 140 40 Q210 22 280 12" stroke="#10B981" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.75"/>
+  </svg>
+
+  <!-- Gráfico serrote com pontos e gradiente azul → verde (direita) -->
+  <svg class="sc-wave sc-wave-2" viewBox="-8 -8 336 126" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="serroteGrad" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0%" stop-color="#1E3A8A"/>
+        <stop offset="35%" stop-color="#2563EB"/>
+        <stop offset="70%" stop-color="#3B82F6"/>
+        <stop offset="100%" stop-color="#10B981"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 85 L55 70 L110 78 L165 45 L220 55 L275 22 L320 8" stroke="url(#serroteGrad)" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="85" r="4.5" fill="#1E3A8A"/>
+    <circle cx="55" cy="70" r="4.5" fill="#2563EB"/>
+    <circle cx="110" cy="78" r="4.5" fill="#2563EB"/>
+    <circle cx="165" cy="45" r="4.5" fill="#3B82F6"/>
+    <circle cx="220" cy="55" r="4.5" fill="#3B82F6"/>
+    <circle cx="275" cy="22" r="4.5" fill="#10B981"/>
+    <circle cx="320" cy="8" r="4.5" fill="#10B981"/>
+  </svg>
+
+  <div class="container">
+    <div class="showcase-inner">
+      <div class="sc-head">
+        <h2>Um sistema. Toda a saúde financeira do seu negócio.</h2>
+        <p>Do lançamento do dia ao painel gerencial do mês, o GPR entrega o que planilha nenhuma consegue.</p>
+      </div>
+      <div class="mockup-wrap">
+        <picture>
+          <source srcset="images/mockup-dashboard.webp" type="image/webp">
+          <img src="images/mockup-dashboard.png" alt="GPR Financeiro em desktop, notebook, tablet e celular" width="1600" height="1067" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="sol-grid">
+      <div class="sol-card">
+        <div class="sol-ico"><i class="ti ti-clock-check" aria-hidden="true"></i></div>
+        <h3 class="sol-t">Visão em tempo real</h3>
+        <p class="sol-d">Saldo em caixa, receita do mês, meta, inadimplência e lucro projetado. Bata o olho e saiba onde você está.</p>
+      </div>
+      <div class="sol-card">
+        <div class="sol-ico"><i class="ti ti-arrows-left-right" aria-hidden="true"></i></div>
+        <h3 class="sol-t">Tudo em um único lugar</h3>
+        <p class="sol-d">Controle de vendas, despesas, contas a receber e contas a pagar centralizados. Uma única fonte de verdade — sem planilha paralela.</p>
+      </div>
+      <div class="sol-card">
+        <div class="sol-ico"><i class="ti ti-file-analytics" aria-hidden="true"></i></div>
+        <h3 class="sol-t">Números que fazem sentido</h3>
+        <p class="sol-d">DRE e DFC no padrão contábil — prontos pra levar ao contador ou pra reunião com sócio.</p>
+      </div>
+      <div class="sol-card">
+        <div class="sol-ico"><i class="ti ti-wave-sine" aria-hidden="true"></i></div>
+        <h3 class="sol-t">Fluxo de caixa com previsão</h3>
+        <p class="sol-d">Veja exatamente quanto você tem hoje e quanto vai sobrar — ou faltar — nas próximas semanas. Decisão sem achismo.</p>
+      </div>
+      <div class="sol-card">
+        <div class="sol-ico"><i class="ti ti-transfer" aria-hidden="true"></i></div>
+        <h3 class="sol-t">Importação e exportação de dados</h3>
+        <p class="sol-d">Traga o que você já tem em planilhas ou outros sistemas. Exporte o que precisa levar ao contador ou ao sócio, no formato certo.</p>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect" id="recursos">
+  <div class="container">
+    <h2 class="sect-t">Cada módulo pensado pra quem precisa decidir</h2>
+    <p class="sect-s">Não é ferramenta pra lançar. É ferramenta pra decidir. Cada tela do GPR entrega uma resposta que planilha demora semanas pra dar.</p>
+    <div class="f-grid">
+      <div class="f-card"><div class="f-ico"><i class="ti ti-layout-dashboard" aria-hidden="true"></i></div><h3 class="f-t">Dashboard</h3><p class="f-d">Saldo em caixa, receita, meta, inadimplência e lucro projetado. Tudo consolidado, tudo visual.</p></div>
+      <div class="f-card"><div class="f-ico"><i class="ti ti-shopping-cart" aria-hidden="true"></i></div><h3 class="f-t">Lançamento de vendas</h3><p class="f-d">Registre em segundos com filtros por status, busca em qualquer coluna e replicação de recorrentes.</p></div>
+      <div class="f-card"><div class="f-ico"><i class="ti ti-receipt" aria-hidden="true"></i></div><h3 class="f-t">Lançamento de despesas</h3><p class="f-d">Categorização contábil pronta, status de pagamento e importação em lote.</p></div>
+      <div class="f-card"><div class="f-ico"><i class="ti ti-chart-histogram" aria-hidden="true"></i></div><h3 class="f-t">DRE completa</h3><p class="f-d">Receita bruta, deduções, custos, lucro bruto, despesas operacionais, lucro líquido — mês a mês.</p></div>
+      <div class="f-card"><div class="f-ico"><i class="ti ti-cash-banknote" aria-hidden="true"></i></div><h3 class="f-t">DFC gerencial</h3><p class="f-d">Entradas e saídas em regime de caixa. Perfeito pra planejamento tributário e prestação de contas.</p></div>
+      <div class="f-card"><div class="f-ico"><i class="ti ti-wave-sine" aria-hidden="true"></i></div><h3 class="f-t">Fluxo de caixa</h3><p class="f-d">Projeção pros próximos 30 dias, previsão por prazo e distribuição por conta corrente.</p></div>
+      <div class="f-card"><div class="f-ico"><i class="ti ti-target-arrow" aria-hidden="true"></i></div><h3 class="f-t">Meta × Realizado <span class="f-badge">GPR</span></h3><p class="f-d">Meta por canal, atingimento em tempo real e projeção anual no ritmo atual (YTD).</p></div>
+      <div class="f-card"><div class="f-ico"><i class="ti ti-scale" aria-hidden="true"></i></div><h3 class="f-t">Orçado × Realizado <span class="f-badge">GPR</span></h3><p class="f-d">Onde você planejou gastar × onde gastou de verdade. Diferença em vermelho quando estourou.</p></div>
+      <div class="f-card"><div class="f-ico"><i class="ti ti-tag" aria-hidden="true"></i></div><h3 class="f-t">Módulo de precificação <span class="f-badge">GPR</span></h3><p class="f-d">Calcule preço de venda com custo direto, impostos, margem desejada e ponto de equilíbrio.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect sect-alt">
+  <div class="container">
+    <h2 class="sect-t">Por que o GPR é diferente</h2>
+    <p class="sect-s">O que a maioria vende como "gestão financeira" é organização de contas. O GPR vai além.</p>
+    <div class="d-grid">
+      <div class="d-card d-1"><h3 class="d-t">Metas de verdade</h3><p class="d-d">Você já procurou um sistema que mostrasse Meta × Realizado por canal, com projeção anual? A maioria não tem. O GPR foi construído em torno disso.</p></div>
+      <div class="d-card d-2"><h3 class="d-t">100% editável e personalizável</h3><p class="d-d">Categorias de lançamentos, despesas, clientes e fornecedores adaptados à sua realidade. Sem lista pronta engessada — você molda o sistema ao seu negócio.</p></div>
+      <div class="d-card d-3"><h3 class="d-t">Demonstrativos completos</h3><p class="d-d">Enquanto apps genéricos entregam "receita menos despesa", o GPR entrega DRE e DFC estruturados como um contador entregaria — mas em tempo real.</p></div>
+      <div class="d-card d-4"><h3 class="d-t">Design que respeita o tempo</h3><p class="d-d">Modo escuro, gráficos exportáveis, filtros rápidos, replicação de lançamentos. Você abre uma vez e sente que é diferente.</p></div>
+      <div class="d-card d-5"><h3 class="d-t">Cresce com você</h3><p class="d-d">Comece com 1 CNPJ, chegue em 10. Comece com 1 usuário, chegue em uma equipe. Sem forçar migração.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect">
+  <div class="container">
+    <h2 class="sect-t">Feito pra quem cansou de operar no escuro</h2>
+    <p class="sect-s">Se você toma decisão sobre dinheiro no seu negócio, o GPR foi pensado pra você.</p>
+    <div class="a-grid">
+      <div class="a-card"><div class="a-l">Pequenas e médias empresas</div></div>
+      <div class="a-card"><div class="a-l">Prestadores de serviço</div></div>
+      <div class="a-card"><div class="a-l">Consultores e mentores</div></div>
+      <div class="a-card"><div class="a-l">Infoprodutores</div></div>
+      <div class="a-card"><div class="a-l">Comércio e varejo</div></div>
+      <div class="a-card"><div class="a-l">Agências e estúdios</div></div>
+      <div class="a-card"><div class="a-l">Clínicas e consultórios</div></div>
+      <div class="a-card"><div class="a-l">Escritórios de contabilidade</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect sect-alt">
+  <div class="container">
+    <h2 class="sect-t">Seus dados protegidos como devem ser</h2>
+    <p class="sect-s">Segurança de nível bancário, backup diário e conformidade total com a LGPD.</p>
+    <div class="s-grid">
+      <div class="s-card"><div class="s-ico"><i class="ti ti-lock" aria-hidden="true"></i></div><h3 class="s-t">Criptografia total</h3><p class="s-d">Toda comunicação por HTTPS. Dados criptografados em trânsito e em repouso.</p></div>
+      <div class="s-card"><div class="s-ico"><i class="ti ti-database-export" aria-hidden="true"></i></div><h3 class="s-t">Backup diário</h3><p class="s-d">Servidores em nuvem com replicação. Se algo der errado, o histórico está intacto.</p></div>
+      <div class="s-card"><div class="s-ico"><i class="ti ti-shield-check" aria-hidden="true"></i></div><h3 class="s-t">Conformidade LGPD</h3><p class="s-d">Você é dono dos seus dados. Pode exportar, corrigir ou pedir exclusão quando quiser.</p></div>
+      <div class="s-card"><div class="s-ico"><i class="ti ti-users-group" aria-hidden="true"></i></div><h3 class="s-t">Controle de acesso</h3><p class="s-d">Cada usuário com permissões próprias. Toda ação registrada em auditoria.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect" id="planos">
+  <div class="container">
+    <h2 class="sect-t">Um plano. Tudo o que você precisa pra decidir.</h2>
+    <p class="sect-s">Sem fidelidade. Sem letra miúda. Comece agora com todos os recursos essenciais pra tirar o negócio da planilha.</p>
+    <div class="plans">
+      <div class="plan rec">
+        <div class="pl-badge">Plano Essencial</div>
+        <div class="pl-tag">Todos os recursos que você precisa pra controlar caixa, DRE, DFC, metas e orçamento — em até 3 CNPJs.</div>
+        <div class="pl-price"><span class="pl-cur">R$</span><span class="pl-val">49,90</span><span class="pl-per">/mês</span></div>
+        <div class="pl-sub">Sem fidelidade</div>
+        <button class="pl-cta">Agendar demonstração</button>
+        <hr class="pl-div" />
+        <div class="pl-ft">O que inclui</div>
+        <ul class="pl-list">
+          <li><i class="ti ti-check" aria-hidden="true"></i>1 usuário · até 3 CNPJs</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>Contas a pagar e receber</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>Fluxo de caixa</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>DRE e DFC automáticos</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>Dashboard visual</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>Meta × Realizado</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>Orçado × Realizado</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>1 GB de armazenamento</li>
+        </ul>
+        <div class="pl-bonus"><i class="ti ti-gift" aria-hidden="true"></i><div><strong>Bônus incluso</strong>Curso de Gestão Financeira para PMEs</div></div>
+      </div>
+    </div>
+    <p class="plans-foot">Sem fidelidade. Cancele quando quiser. Bônus do Curso de Gestão Financeira para PMEs incluso.</p>
+  </div>
+</section>
+
+<section class="course">
+  <div class="container">
+    <div class="course-inner">
+      <div>
+        <div class="course-tag">Bônus exclusivo — grátis com qualquer plano</div>
+        <h2 class="course-t">Curso de <span>Gestão Financeira</span> para Pequenas e Médias Empresas</h2>
+        <p class="course-sub">Mais do que uma ferramenta, você recebe o método. Um curso prático e direto que ensina o dono do negócio a interpretar os próprios números, tomar decisões com base em dado e sair da rotina de "operar no escuro".</p>
+        <ul class="course-list">
+          <li><i class="ti ti-check" aria-hidden="true"></i>Como estruturar plano de contas do zero (mesmo sem contador)</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>DRE e DFC descomplicados — o que cada linha significa na prática</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>Como definir metas realistas e acompanhar semana a semana</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>Precificação: custo, margem, imposto e ponto de equilíbrio</li>
+          <li><i class="ti ti-check" aria-hidden="true"></i>Fluxo de caixa: prever, antecipar e nunca mais ser pego de surpresa</li>
+        </ul>
+        <div class="course-meta">
+          <div class="course-meta-item"><i class="ti ti-player-play" aria-hidden="true"></i>+8 horas de conteúdo</div>
+          <div class="course-meta-item"><i class="ti ti-device-laptop" aria-hidden="true"></i>Acesso vitalício</div>
+          <div class="course-meta-item"><i class="ti ti-certificate" aria-hidden="true"></i>Certificado de conclusão</div>
+        </div>
+        <button class="course-cta"><i class="ti ti-calendar-event" aria-hidden="true"></i>Quero o curso incluso</button>
+      </div>
+      <div class="course-visual">
+        <div class="course-visual-badge"><i class="ti ti-star" aria-hidden="true"></i>Bônus</div>
+        <picture>
+          <source srcset="images/curso-bonus.webp" type="image/webp">
+          <img src="images/curso-bonus.png" alt="Curso de Gestão Financeira para PMEs" width="900" height="1125" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect sect-alt">
+  <div class="container">
+    <h2 class="sect-t">O que dizem os empresários que já usam</h2>
+    <p class="sect-s">Depoimentos reais de quem trocou planilha por decisão baseada em dado.</p>
+    <div class="t-grid">
+      <div class="t-card">
+        <div class="t-stars"><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i></div>
+        <p class="t-q">"Pela primeira vez em 6 anos de empresa eu sei exatamente quanto lucrei no mês. O painel de metas mudou a forma como eu olho pro meu negócio."</p>
+        <div class="t-au"><div class="t-av">M</div><div><div class="t-nm">M. Almeida</div><div class="t-rl">Consultoria · SP</div></div></div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars"><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i></div>
+        <p class="t-q">"Sai da planilha e nunca mais voltei. O Orçado × Realizado me mostrou onde estava perdendo dinheiro sem perceber."</p>
+        <div class="t-au"><div class="t-av">R</div><div><div class="t-nm">R. Souza</div><div class="t-rl">Agência digital · MG</div></div></div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars"><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i><i class="ti ti-star" aria-hidden="true"></i></div>
+        <p class="t-q">"Gerencio 4 CNPJs em um só painel. O DRE mensal que meu contador levava 15 dias, agora sai em segundos."</p>
+        <div class="t-au"><div class="t-av">J</div><div><div class="t-nm">J. Ferreira</div><div class="t-rl">Grupo varejista · PR</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="container">
+    <div class="cta-final-inner">
+      <h2>Pronto pra ver o GPR funcionando no seu negócio?</h2>
+      <p>Agende uma demonstração e veja como o GPR se encaixa na sua realidade. Sem compromisso, sem enrolação.</p>
+      <button class="cta-fb"><i class="ti ti-calendar-event" aria-hidden="true"></i>Agendar demonstração</button>
+      <div class="cta-fs">Atendimento humano no WhatsApp · Resposta em minutos</div>
+    </div>
+  </div>
+</section>
+
+<section class="sect">
+  <div class="container">
+    <h2 class="sect-t">Dúvidas frequentes</h2>
+    <p class="sect-s">Se ficou alguma dúvida que não está aqui, fala com a gente no WhatsApp.</p>
+    <div class="faq">
+      <details class="faq-i"><summary>Preciso ter CNPJ pra usar o GPR?</summary><div class="faq-a">Não. O GPR também atende profissionais autônomos que operam como pessoa física — mas foi pensado pra dar o seu melhor em quem já tem operação empresarial.</div></details>
+      <details class="faq-i"><summary>Como funciona a contratação?</summary><div class="faq-a">Você agenda uma demonstração pelo WhatsApp, conversa com nosso time comercial pra ver se o GPR é o que você precisa e escolhe o plano. Sem fidelidade, cancele quando quiser.</div></details>
+      <details class="faq-i"><summary>Meus dados estão seguros?</summary><div class="faq-a">Sim. Criptografia em trânsito e em repouso, backup diário automático e conformidade total com a LGPD.</div></details>
+      <details class="faq-i"><summary>Posso cancelar quando quiser?</summary><div class="faq-a">Sim. Não temos fidelidade. Você cancela dentro da própria plataforma, em um clique.</div></details>
+      <details class="faq-i"><summary>Consigo gerenciar mais de um CNPJ?</summary><div class="faq-a">Sim. O plano Intermediário atende até 3 CNPJs e o Avançado até 10. Troque de perfil em um clique dentro da plataforma.</div></details>
+      <details class="faq-i"><summary>O GPR emite nota fiscal?</summary><div class="faq-a">Ainda não. O foco do GPR é gestão financeira estratégica: fluxo de caixa, DRE, DFC, metas e orçamento. Emissão de NF está no roadmap.</div></details>
+      <details class="faq-i"><summary>Tem aplicativo mobile?</summary><div class="faq-a">A plataforma é 100% responsiva e funciona bem no celular via navegador. Um app nativo está no roadmap.</div></details>
+      <details class="faq-i"><summary>Como funciona o suporte?</summary><div class="faq-a">No Básico o suporte é por chat. No Intermediário você tem prioridade na fila. No Avançado o atendimento é via WhatsApp direto, com horário estendido.</div></details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="f-grid-fp">
+      <div>
+        <div class="f-brand">
+          <div class="brand-icon"><i class="ti ti-chart-line" aria-hidden="true"></i></div>
+          <div class="f-brand-t">GPR Financeiro</div>
+        </div>
+        <p class="f-about">A gestão financeira que transforma lançamentos em decisões estratégicas. Feito pra quem quer parar de operar no escuro.</p>
+      </div>
+      <div class="f-col">
+        <div class="f-col-t">Produto</div>
+        <a href="#recursos">Recursos</a>
+        <a href="#planos">Planos</a>
+        <a href="#">Demonstração</a>
+        <a href="#">Novidades</a>
+      </div>
+      <div class="f-col">
+        <div class="f-col-t">Empresa</div>
+        <a href="#">Sobre</a>
+        <a href="#">Blog</a>
+        <a href="#">Contato</a>
+        <a href="#">Trabalhe conosco</a>
+      </div>
+      <div class="f-col">
+        <div class="f-col-t">Legal</div>
+        <a href="#">Termos de uso</a>
+        <a href="#">Privacidade</a>
+        <a href="#">LGPD</a>
+        <a href="#">Segurança</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <div>© 2026 GPR Financeiro · Todos os direitos reservados</div>
+      <div class="f-soc">
+        <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram" aria-hidden="true"></i></a>
+        <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube" aria-hidden="true"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
